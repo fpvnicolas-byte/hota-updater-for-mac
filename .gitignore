@@ -1,0 +1,11 @@
+.build/
+dist/
+.DS_Store
+.swiftpm/
+*.xcodeproj/
+xcuserdata/
+DerivedData/
+*.prg
+*.dmg
+*.zip
+*.exe
